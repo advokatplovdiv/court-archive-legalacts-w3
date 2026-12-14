@@ -1,26 +1,26 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w3",
- "updated": "2026-12-14 19:25 UTC",
+ "updated": "2026-12-14 19:37 UTC",
  "tasks": [
   {
    "court": "os_blagoevgrad",
    "label": "ОС Благоевград",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2690,
-   "other": 3222
+   "other": 3227
   },
   {
    "court": "os_dobrich",
    "label": "ОС Добрич",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 05 № 57",
+   "decisions": 20,
+   "other": 31
   },
   {
    "court": "os_vidin",
@@ -220,7 +220,7 @@
    "state": "чака",
    "at": "",
    "decisions": 2690,
-   "other": 3222
+   "other": 3227
   },
   {
    "court": "os_dobrich",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 20,
+   "other": 31
   },
   {
    "court": "os_vidin",

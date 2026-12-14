@@ -1,27 +1,14 @@
 {
- "task": 0,
- "year_i": 6,
+ "task": 1,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1380,
- "misses": 60,
- "done_tasks": [],
- "pause_until": 0,
- "cycle_reqs": 952,
- "disc": 1,
- "blocked_runs": 0,
- "vlist": [
-  [
-   2020,
-   "05"
-  ],
-  [
-   2020,
-   "01"
-  ],
-  [
-   2015,
-   "09"
-  ]
+ "n": 57,
+ "misses": 0,
+ "done_tasks": [
+  "os_blagoevgrad"
  ],
- "vi": 1
+ "pause_until": 1797278861.4630284,
+ "cycle_reqs": 1400,
+ "disc": 1,
+ "blocked_runs": 0
 }
