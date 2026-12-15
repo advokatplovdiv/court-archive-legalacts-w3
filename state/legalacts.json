@@ -1,15 +1,15 @@
 {
  "task": 2,
  "year_i": 3,
- "kind_i": 0,
- "n": 195,
- "misses": 1,
+ "kind_i": 1,
+ "n": 441,
+ "misses": 36,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich"
  ],
- "pause_until": 0,
- "cycle_reqs": 418,
+ "pause_until": 1797379214.811274,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0
 }
