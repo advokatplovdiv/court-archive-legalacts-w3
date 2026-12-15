@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 5,
  "kind_i": 0,
- "n": 238,
+ "n": 703,
  "misses": 0,
  "done_tasks": [
   "os_blagoevgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 16,
+ "cycle_reqs": 1223,
  "disc": 1,
  "blocked_runs": 0
 }
