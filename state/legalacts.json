@@ -10,14 +10,10 @@
   "os_vidin"
  ],
  "pause_until": 0,
- "cycle_reqs": 636,
+ "cycle_reqs": 917,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
-  [
-   2,
-   2016
-  ],
   [
    2,
    2015
@@ -109,6 +105,11 @@
     "probed": 71,
     "found_cases": 4,
     "acts": 5
+   },
+   "2016": {
+    "probed": 91,
+    "found_cases": 5,
+    "acts": 7
    }
   }
  }
