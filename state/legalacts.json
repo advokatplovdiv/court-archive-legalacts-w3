@@ -10,14 +10,10 @@
   "os_vidin"
  ],
  "pause_until": 0,
- "cycle_reqs": 656,
+ "cycle_reqs": 765,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
-  [
-   0,
-   2015
-  ],
   [
    1,
    2020
@@ -94,6 +90,11 @@
     "probed": 308,
     "found_cases": 11,
     "acts": 11
+   },
+   "2015": {
+    "probed": 35,
+    "found_cases": 4,
+    "acts": 4
    }
   }
  }
