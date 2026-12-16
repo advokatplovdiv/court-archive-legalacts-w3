@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 0,
  "kind_i": 0,
- "n": 2920,
- "misses": 4,
+ "n": 3416,
+ "misses": 8,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
   "os_vidin"
  ],
  "pause_until": 0,
- "cycle_reqs": 414,
+ "cycle_reqs": 1011,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
