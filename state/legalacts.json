@@ -13,12 +13,7 @@
  "cycle_reqs": 1222,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   3,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_blagoevgrad": {
@@ -115,6 +110,13 @@
     "probed": 294,
     "found_cases": 6,
     "acts": 8
+   }
+  },
+  "as_sofia": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
