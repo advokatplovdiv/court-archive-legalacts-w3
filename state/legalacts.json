@@ -1,16 +1,16 @@
 {
  "task": 3,
  "year_i": 5,
- "kind_i": 0,
- "n": 5507,
- "misses": 18,
+ "kind_i": 1,
+ "n": 165,
+ "misses": 22,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
   "os_vidin"
  ],
  "pause_until": 0,
- "cycle_reqs": 455,
+ "cycle_reqs": 1098,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
