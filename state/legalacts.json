@@ -2,7 +2,7 @@
  "task": 4,
  "year_i": 2,
  "kind_i": 1,
- "n": 5119,
+ "n": 5336,
  "misses": 0,
  "done_tasks": [
   "os_blagoevgrad",
@@ -10,8 +10,8 @@
   "os_vidin",
   "as_sofia"
  ],
- "pause_until": 1797885099.9847286,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 497,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
