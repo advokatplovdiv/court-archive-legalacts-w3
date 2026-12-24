@@ -2,18 +2,18 @@
  "task": 4,
  "year_i": 5,
  "kind_i": 0,
- "n": 868,
- "misses": 6,
+ "n": 963,
+ "misses": 0,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
   "os_vidin",
   "as_sofia"
  ],
- "pause_until": 1798141551.0603797,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 0,
  "disc": 1,
- "blocked_runs": 0,
+ "blocked_runs": 1,
  "gapq": [],
  "gapv": 1,
  "gapstats": {
