@@ -121,58 +121,6 @@
   ]
  },
  {
-  "court": "rs_montana",
-  "label": "РС Монтана",
-  "code": "RC163",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 5044,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
-  "court": "rs_gabrovo",
-  "label": "РС Габрово",
-  "code": "RC421",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 3771,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
   "court": "rs_karlovo",
   "label": "РС Карлово",
   "code": "RC532",
