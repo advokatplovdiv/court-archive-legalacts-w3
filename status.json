@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w3",
- "updated": "2026-12-26 13:03 UTC",
+ "updated": "2026-12-26 13:33 UTC",
  "tasks": [
   {
    "court": "os_blagoevgrad",
@@ -48,9 +48,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2015 вид 02 № 701",
-   "decisions": 21033,
-   "other": 4432
+   "at": "2015 вид 02 № 1082",
+   "decisions": 21216,
+   "other": 4444
   },
   {
    "court": "rs_karlovo",
@@ -139,8 +139,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 21033,
-   "other": 4432
+   "decisions": 21216,
+   "other": 4444
   },
   {
    "court": "rs_dobrich",
