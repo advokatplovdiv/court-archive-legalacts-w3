@@ -2,7 +2,7 @@
  "task": 5,
  "year_i": 3,
  "kind_i": 0,
- "n": 1544,
+ "n": 1752,
  "misses": 11,
  "done_tasks": [
   "os_blagoevgrad",
@@ -12,7 +12,7 @@
   "rs_varna"
  ],
  "pause_until": 0,
- "cycle_reqs": 832,
+ "cycle_reqs": 1324,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
