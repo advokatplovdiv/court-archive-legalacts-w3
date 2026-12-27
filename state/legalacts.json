@@ -1,9 +1,9 @@
 {
  "task": 5,
  "year_i": 1,
- "kind_i": 0,
- "n": 1978,
- "misses": 7,
+ "kind_i": 1,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
@@ -11,9 +11,9 @@
   "as_sofia",
   "rs_varna"
  ],
- "pause_until": 1798356734.4124908,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 369,
+ "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
