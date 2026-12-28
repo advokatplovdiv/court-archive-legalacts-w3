@@ -2,8 +2,8 @@
  "task": 6,
  "year_i": 2,
  "kind_i": 0,
- "n": 656,
- "misses": 3,
+ "n": 869,
+ "misses": 19,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
@@ -13,7 +13,7 @@
   "rs_karlovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 865,
+ "cycle_reqs": 1304,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
