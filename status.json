@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w3",
- "updated": "2026-12-29 15:51 UTC",
+ "updated": "2026-12-29 15:53 UTC",
  "tasks": [
   {
    "court": "os_blagoevgrad",
@@ -68,7 +68,7 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2015 вид 01 № 435",
+   "at": "2015 вид 01 № 448",
    "decisions": 1835,
    "other": 0
   },
