@@ -1,8 +1,8 @@
 {
  "task": 7,
- "year_i": 0,
- "kind_i": 1,
- "n": 44,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_blagoevgrad",
@@ -13,11 +13,16 @@
   "rs_karlovo",
   "rs_mezdra"
  ],
- "pause_until": 1798582162.6101255,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 756,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_blagoevgrad": {
