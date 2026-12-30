@@ -2,7 +2,7 @@
  "task": 7,
  "year_i": 1,
  "kind_i": 1,
- "n": 1,
+ "n": 107,
  "misses": 0,
  "done_tasks": [
   "os_blagoevgrad",
@@ -13,9 +13,9 @@
   "rs_karlovo",
   "rs_mezdra"
  ],
- "pause_until": 0,
- "cycle_reqs": 1210,
- "disc": 0,
+ "pause_until": 1798598069.9924414,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
