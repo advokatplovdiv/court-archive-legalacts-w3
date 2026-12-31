@@ -1,9 +1,9 @@
 {
- "task": 7,
- "year_i": 6,
+ "task": 8,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 439,
+ "misses": 5,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
@@ -11,11 +11,12 @@
   "as_sofia",
   "rs_varna",
   "rs_karlovo",
-  "rs_mezdra"
+  "rs_mezdra",
+  "rs_velingrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 772,
- "disc": 0,
+ "cycle_reqs": 1273,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
