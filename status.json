@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w3",
- "updated": "2027-01-01 17:54 UTC",
+ "updated": "2027-01-01 18:27 UTC",
  "tasks": [
   {
    "court": "os_blagoevgrad",
@@ -106,7 +106,7 @@
    "label": "РС Поморие",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "from": "",
    "decisions": 1770,
@@ -117,10 +117,10 @@
    "label": "РС Раднево",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2020 вид 01 № 505",
    "from": "",
-   "decisions": 0,
+   "decisions": 56,
    "other": 0
   },
   {
@@ -252,7 +252,7 @@
    "state": "чака",
    "at": "",
    "from": "",
-   "decisions": 0,
+   "decisions": 56,
    "other": 0
   },
   {

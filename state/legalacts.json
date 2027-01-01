@@ -1,9 +1,9 @@
 {
- "task": 9,
- "year_i": 6,
+ "task": 10,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 505,
+ "misses": 54,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
@@ -13,11 +13,12 @@
   "rs_karlovo",
   "rs_mezdra",
   "rs_velingrad",
-  "rs_elin_pelin"
+  "rs_elin_pelin",
+  "rs_pomorie"
  ],
  "pause_until": 0,
- "cycle_reqs": 400,
- "disc": 0,
+ "cycle_reqs": 966,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -342,5 +343,6 @@
     "acts": 0
    }
   }
- }
+ },
+ "empty_run": 0
 }
