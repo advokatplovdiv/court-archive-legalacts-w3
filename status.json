@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w3",
- "updated": "2027-01-01 01:33 UTC",
+ "updated": "2027-01-01 02:06 UTC",
  "tasks": [
   {
    "court": "os_blagoevgrad",
@@ -9,6 +9,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2702,
    "other": 3235
   },
@@ -19,6 +20,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2469,
    "other": 2646
   },
@@ -29,6 +31,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1497,
    "other": 1124
   },
@@ -39,6 +42,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 4067,
    "other": 8119
   },
@@ -49,6 +53,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 23063,
    "other": 4562
   },
@@ -59,6 +64,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2419,
    "other": 0
   },
@@ -69,6 +75,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2119,
    "other": 0
   },
@@ -79,6 +86,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2765,
    "other": 0
   },
@@ -89,6 +97,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1603,
    "other": 0
   },
@@ -98,8 +107,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2019 вид 01 № 632",
-   "decisions": 270,
+   "at": "2019 вид 01 № 834",
+   "from": "",
+   "decisions": 349,
    "other": 0
   },
   {
@@ -109,6 +119,7 @@
    "years": "2020-2015",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -119,6 +130,7 @@
    "years": "2020-2015",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -129,6 +141,7 @@
    "years": "2020-2015",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -139,6 +152,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 23063,
    "other": 4562
   },
@@ -149,6 +163,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -159,6 +174,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -169,6 +185,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -179,6 +196,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 2419,
    "other": 0
   },
@@ -189,6 +207,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 2119,
    "other": 0
   },
@@ -199,6 +218,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 2765,
    "other": 0
   },
@@ -209,6 +229,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1603,
    "other": 0
   },
@@ -219,7 +240,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 270,
+   "from": "",
+   "decisions": 349,
    "other": 0
   },
   {
@@ -229,6 +251,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -239,6 +262,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -249,6 +273,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -259,6 +284,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -269,6 +295,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   }
