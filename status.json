@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w3",
- "updated": "2027-01-01 11:31 UTC",
+ "updated": "2027-01-01 11:49 UTC",
  "tasks": [
   {
    "court": "os_blagoevgrad",
@@ -107,9 +107,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2016 вид 01 № 218",
+   "at": "2016 вид 01 № 361",
    "from": "",
-   "decisions": 1108,
+   "decisions": 1139,
    "other": 0
   },
   {
@@ -241,7 +241,7 @@
    "state": "чака",
    "at": "",
    "from": "",
-   "decisions": 1108,
+   "decisions": 1139,
    "other": 0
   },
   {
