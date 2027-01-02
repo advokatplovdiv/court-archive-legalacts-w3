@@ -2,8 +2,8 @@
  "task": 11,
  "year_i": 1,
  "kind_i": 1,
- "n": 105,
- "misses": 4,
+ "n": 297,
+ "misses": 56,
  "done_tasks": [
   "os_blagoevgrad",
   "os_dobrich",
@@ -17,8 +17,8 @@
   "rs_pomorie",
   "rs_radnevo"
  ],
- "pause_until": 0,
- "cycle_reqs": 983,
+ "pause_until": 1798904851.1839876,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
